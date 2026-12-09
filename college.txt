@@ -1,0 +1,3 @@
+Welcome to College FAQ Helper!
+Library timings: 8:30 AM to 4 PM
+Attendance required: 75 percent
