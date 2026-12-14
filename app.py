@@ -42,7 +42,9 @@ def api_ask():
 @app.get("/health")
 def health():
     return jsonify(status="ok")
-
+@app.route("/about")
+def about():
+    return "<h1>About College FAQ Helper</h1><p>Built using Python Flask.</p>"
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=True, port=5001)
