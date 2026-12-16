@@ -1,0 +1,18 @@
+DAY 10 – FIRST AI API CALL
+
+Tool: Google Gemini API
+Language: Python
+
+Test 1:
+Prompt: Explain what an API is to a college student in two sentences.
+Status: 200
+Result: Received AI response successfully.
+
+Test 2:
+Prompt: Explain machine learning with a simple real-life example.
+Status: 200
+Result: Received AI response successfully.
+
+Conclusion:
+I successfully connected Python to Gemini using an API key.
+I learned how to send prompts and receive AI-generated responses.

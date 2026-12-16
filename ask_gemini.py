@@ -14,8 +14,7 @@ reply = requests.post(
     headers={"x-goog-api-key": key},
     json={
         "model": os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"),
-        "input": "Explain what an API is to a college student in two sentences.",
-        "store": False,
+        "input": "Explain machine learning with a simple real-life example.",
     },
     timeout=30,
 )
