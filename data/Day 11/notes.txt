@@ -1,0 +1,12 @@
+# Day 11 – Agents and Google Antigravity
+
+1. Created and ran a simple Python agent using agent_demo.py.
+2. Set a weekly study goal of 6 hours.
+3. Used a tool to check available study hours.
+4. Created and checked a weekly study plan.
+5. Tested human approval using yes and no.
+6. Installed Google Antigravity and opened my day25 project.
+7. Used Antigravity to explain my Python code line by line.
+8. Verified three AI-generated claims against the actual code.
+
+**Conclusion:** Learned how AI agents plan tasks, use tools, check results and require human approval before important actions.
