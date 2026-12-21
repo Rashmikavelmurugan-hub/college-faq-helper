@@ -1,7 +1,7 @@
 # Intent
 
 ## Problem
-Students walk to the office to ask the same simple questions.
+Students find it difficult to get accurate college information quickly. They often depend on classmates or visit the college office to get answers.
 
 ## Users
 Students of our college. The office staff also benefit.
