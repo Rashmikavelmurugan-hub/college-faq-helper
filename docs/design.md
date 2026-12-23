@@ -16,7 +16,7 @@
 | faq.py | Reads the FAQ and finds a section |
 | ai.py | Calls the AI model |
 | limiter.py | Limits AI calls per minute |
-| data/faq.md | The approved FAQ text |
+| docs/data/faq.md | The approved FAQ text |
 | templates/index.html | The page |
 | static/style.css | Colours and layout |
 | tests/ | Automatic tests |
