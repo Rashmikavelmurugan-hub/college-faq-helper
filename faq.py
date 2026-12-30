@@ -10,6 +10,16 @@ SKIP = {
     "where", "how", "and", "or", "it", "be", "get", "will", "if", "need",
     "please", "college",
 }
+SYNONYMS = {
+    "borrowed": "book",
+    "return": "fine",
+    "stay": "hostel",
+    "campus": "hostel",
+    "proof": "bonafide",
+    "study": "bonafide",
+    "obtain": "request",
+}
+
 
 
 def words(text):
@@ -20,6 +30,7 @@ def words(text):
             continue
         if len(word) > 3 and word.endswith("s"):
             word = word[:-1]
+        word = SYNONYMS.get(word, word)
         found.add(word)
     return found
 

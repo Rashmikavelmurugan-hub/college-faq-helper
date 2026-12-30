@@ -29,4 +29,14 @@ def test_unrelated_question():
 
 
 def test_fee_payment():
-    assert title_for("How do I pay my fee?") == "Fee payment"
+    assert title_for("How do I pay my fee?")== "Fee payment"
+def test_library_book_return():
+    assert title_for("When should I return my borrowed book?") == "Library fines"
+
+
+def test_hostel_stay():
+    assert title_for("Where can I stay inside campus?") == "Hostel rules"
+
+
+def test_bonafide_certificate():
+    assert title_for("How do I obtain proof that I study here?") == "Bonafide certificate"
